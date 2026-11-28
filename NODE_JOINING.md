@@ -68,6 +68,7 @@ The chain has a single signer today (the operator, `0xD843A526EC1DDc009510c2cd34
 - **Policy:** we prefer validators who also mine pBitcoin. That is a policy the operator applies when voting, not a rule in the code. Mining stays open whether or not you validate — see [MINING.md](MINING.md).
 - **If a validator goes offline, the chain keeps going.** The next signer seals after a short delay. The chain only stops if every signer is offline at once.
 - **A validator can be removed by a vote of the existing signers.**
+- **Sealing pays in pBitcoin.** The [SealerReward](contracts/SealerReward.sol) contract pays **0.001 pBitcoin per block** to the sealer (`block.coinbase`), on top of the PDOGE gas fees. The pool is funded with 500 pBitcoin and topped up from mining. Anyone can call `claim()` on the contract, but the payment always goes to the sealer of the current block, never the caller. Contract: `0xC74a93AF53ceFAdD2F45496E4067F6b3EE545B09`. Details: [MINING.md](MINING.md#sealer-rewards).
 
 ## Gas: you need PDOGE, not PETH
 
