@@ -65,6 +65,10 @@ That's it — you're on the live chain. To use it in MetaMask: RPC `https://34.1
 
 The chain has a single signer today (the operator, `0xD843A526EC1DDc009510c2cd3403f06b2094C356`). New validators are voted in by the existing signers — no token stake, just a vote. Run a reliable synced node, then open a GitHub issue with your node's enode and address, and an existing signer will propose you with `clique.propose("0xYourAddress", true)`.
 
+- **Policy:** we prefer validators who also mine pBitcoin. That is a policy the operator applies when voting, not a rule in the code. Mining stays open whether or not you validate — see [MINING.md](MINING.md).
+- **If a validator goes offline, the chain keeps going.** The next signer seals after a short delay. The chain only stops if every signer is offline at once.
+- **A validator can be removed by a vote of the existing signers.**
+
 ## Gas: you need PDOGE, not PETH
 
 PDOGE is the chain's native gas token. **PETH cannot pay for gas** — it's an ERC20 on Ethereum mainnet. To get starter PDOGE, use the free faucet on the site — https://34.148.123.122.nip.io/site/ , "Get free PDOGE" section: 1 PDOGE per address per day, no sign-up. Or open a GitHub issue with your PDOGE address and the operator will fund enough for gas.
@@ -75,4 +79,3 @@ PDOGE is the chain's native gas token. **PETH cannot pay for gas** — it's an E
 - **"clique does not support shanghai fork"** — wrong genesis or geth too new. Use the genesis above and geth 1.13.15. The chain is pre-Shanghai by design.
 - **Node won't peer** — check TCP/UDP 30303 is open, then `admin.addPeer` with the enode above. If your enode shows `discport=0`, you started with `--nodiscover`; restart without it.
 - **Wrong chain / empty state** — you initialised with the wrong genesis. Wipe it (`rm -rf ./pdoge-data`) and re-init with the genesis from this repo.
-
