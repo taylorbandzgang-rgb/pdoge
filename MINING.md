@@ -2,7 +2,9 @@
 
 pBitcoin is a mineable token that lives **only** on the PDOGE chain (chain ID **42069**). Fair launch, zero premine, fixed 21M cap, Bitcoin-style halvings. Mining is proof-of-work inside the token contract — anyone can mine.
 
-> **Numbers below are live as of 2026-11-15 ~09:31 EST, block 29967.** They change with every mint. Refresh them anytime with `PBITCOIN_ADDRESS=0x9575766161412b548300c231D883224F85d60DbD node scripts/pbitcoin-status.js` (read-only, no key needed) — it prints the same table from the chain itself.
+> **Numbers below are live as of 2026-11-28.** They change with every mint. Refresh them anytime with `PBITCOIN_ADDRESS=0x9575766161412b548300c231D883224F85d60DbD node scripts/pbitcoin-status.js` (read-only, no key needed) — it prints the same table from the chain itself.
+>
+> **Chain wiped 2026-11-28:** the VM ran out of memory and geth recovered only to the Nov 13 state (block 281), starting a new history. Mining restarted from there. The Nov 15 numbers (9,050 minted, 181 mints) are from the old history and are gone. Supply was 4,500 as of Nov 28 — run the status script for the live number.
 >
 > **Redeployed 2026-11-12:** the original contract was lost when the old anvil chain was wiped. This is the current contract on the multi-node geth chain (chain 42069). The old address `0x2D3D8Be994ee04531Bfcef9234Be26E793DF5C37` is dead — do not use it.
 
@@ -13,16 +15,23 @@ pBitcoin is a mineable token that lives **only** on the PDOGE chain (chain ID **
 | **Contract** | `0x9575766161412b548300c231D883224F85d60DbD` |
 | **Name / symbol** | pBitcoin / ₿ (the Bitcoin glyph — this is *not* real Bitcoin, and the BTC ticker is deliberately not used) |
 | **Decimals** | 8 |
-| **Minted so far** | **9,050.0 / 21,000,000 (0.043095%)** |
-| **Successful mints** | **181** |
+| **Minted so far** | **4,500 / 21,000,000** (as of Nov 28, 2026 — run the status script for the live number) |
 | **Reward era** | **0 — 50 pBitcoin per mint** (halves at 10,500,000 minted, then 15,750,000, then 18,375,000…) |
-| **Mining difficulty** | **814,502** hashes expected per mint |
-| **Next mint, estimated** | ~45s at 18k H/s (the reference JS miner) · ~0.8s at 1 MH/s |
-| **First mint** | tx `0xe51a3173c7d3f057b51556788ae348912227bebee1e6c8b66d005a02e8d9af92`, block 965 (on the current chain) |
 
-About that estimate: nobody knows the network hashrate, so there is no single "time to next mint." The expected work is the difficulty — 814,502 hashes — and the time is just that divided by *your* hashrate. The contract retargets toward ~10 minutes between mints, so as more miners join, difficulty climbs and each mint takes longer.
+Successful mints, difficulty, and the next-mint estimate change constantly — run the status script above for the live numbers.
+
+About that estimate: nobody knows the network hashrate, so there is no single "time to next mint." The expected work is the difficulty, and the time is just that divided by *your* hashrate. The contract retargets toward ~10 minutes between mints, so as more miners join, difficulty climbs and each mint takes longer.
 
 **See every mint:** the live [Mint Explorer](https://34.148.123.122.nip.io/site/mining.html) on the official site lists all mints with block, time, transaction hash, miner, nonce and solution digest — read straight from the chain, refreshing every 30 seconds.
+
+## Rules
+
+- **Mining is open to anyone.** No permission, no allowlist, no staking. The contract does not check whether you are a validator.
+- **Mining runs on your own CPU.** Your machine does the guessing; the chain's nodes record the result.
+- **You need PDOGE to pay for gas.** Get 1 free PDOGE a day from the faucet on the official site — https://34.148.123.122.nip.io/site/ ("Get free PDOGE" section). No sign-up.
+- **You need your own PDOGE node to send a mint** — the public RPC does not accept sends. Full node guide: [NODE_JOINING.md](NODE_JOINING.md).
+- **Validators are separate from mining.** Anyone can run a node; validators are voted in by the existing signers. We prefer validators who also mine, but that is a policy, not a rule in the code. If you don't validate, mining is unaffected.
+- **pBitcoin lives only on the PDOGE chain.** It is not bridged to mainnet. wPETH minting is paused after the Nov 28 chain wipe — PETH locked in the mainnet vault stays safe on Ethereum, but do not lock new PETH expecting wPETH right now.
 
 ## Mine it — one command (after setup)
 
@@ -51,7 +60,7 @@ Don't take this page's word for it. Everything above is readable from the chain 
 # Same numbers, straight from the contract (read-only, public RPC):
 PBITCOIN_ADDRESS=0x9575766161412b548300c231D883224F85d60DbD node scripts/pbitcoin-status.js
 
-# Or raw RPC — totalSupply() is 0x18160ddd, and 9,050.0 pBitcoin = 905,000,000,000 base units:
+# Or raw RPC — totalSupply() as of Nov 28 is 0x68c6171400 (4,500.0 pBitcoin = 450,000,000,000 base units):
 curl -s -X POST https://34.148.123.122.nip.io -H 'Content-Type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"eth_call","params":[{"to":"0x9575766161412b548300c231D883224F85d60DbD","data":"0x18160ddd"},"latest"]}'
 ```
@@ -78,5 +87,6 @@ Read the contract source before trusting it: [contracts/pBitcoin.sol](contracts/
 - **Contract source:** [contracts/pBitcoin.sol](contracts/pBitcoin.sol)
 - **Miner:** [scripts/mine-pbitcoin.js](scripts/mine-pbitcoin.js) · **Live status script:** [scripts/pbitcoin-status.js](scripts/pbitcoin-status.js)
 - **Run a node:** [NODE_JOINING.md](NODE_JOINING.md)
+- **Official site:** https://34.148.123.122.nip.io/site/ — faucet, mining page, and the rules
 - **Chain:** PDOGE, chain ID 42069, RPC https://34.148.123.122.nip.io
 - **Main repo:** [README.md](README.md)
