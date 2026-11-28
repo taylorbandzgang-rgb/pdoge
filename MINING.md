@@ -33,6 +33,18 @@ About that estimate: nobody knows the network hashrate, so there is no single "t
 - **Validators are separate from mining.** Anyone can run a node; validators are voted in by the existing signers. We prefer validators who also mine, but that is a policy, not a rule in the code. If you don't validate, mining is unaffected.
 - **pBitcoin lives only on the PDOGE chain.** It is not bridged to mainnet. wPETH minting is paused after the Nov 28 chain wipe — PETH locked in the mainnet vault stays safe on Ethereum, but do not lock new PETH expecting wPETH right now.
 
+## Sealer rewards
+
+Sealing blocks also pays in pBitcoin, on top of the PDOGE gas fees the sealer already collects. The [SealerReward](contracts/SealerReward.sol) contract holds a pool of already-mined pBitcoin and pays **0.001 pBitcoin per block** to the sealer (`block.coinbase`).
+
+- **Contract:** `0xC74a93AF53ceFAdD2F45496E4067F6b3EE545B09` — source: [contracts/SealerReward.sol](contracts/SealerReward.sol)
+- **Rate:** 0.001 pBitcoin per block (100,000 base units at 8 decimals). The owner can change the rate; the pool is topped up from mined pBitcoin.
+- **Pool:** funded with 500 pBitcoin at launch (Nov 28, 2026), topped up from mining as it pays out.
+- **How to claim:** anyone can call `claim()` on the contract, but the payment always goes to the sealer of the current block, never the caller. A block with no claim is skipped — it is not paid retroactively. One payment per block.
+- **Why it exists:** it ties validating to mining. Validators are still voted in by the existing signers (see [NODE_JOINING.md](NODE_JOINING.md)), and we still prefer validators who also mine — but now sealing itself earns the mined coin, so the people securing the chain are paid in the coin they mine.
+
+The pool is not a mint: it only pays out pBitcoin that was already mined. It cannot create new supply. The contract is **unaudited** and experimental.
+
 ## Mine it — one command (after setup)
 
 You need your own PDOGE node (the public RPC rejects sends), a little PDOGE for gas, and a miner key. Full node guide: [NODE_JOINING.md](NODE_JOINING.md).
@@ -85,6 +97,7 @@ Read the contract source before trusting it: [contracts/pBitcoin.sol](contracts/
 ## Links
 
 - **Contract source:** [contracts/pBitcoin.sol](contracts/pBitcoin.sol)
+- **Sealer rewards:** [contracts/SealerReward.sol](contracts/SealerReward.sol) — pays 0.001 pBitcoin per block to the sealer; contract `0xC74a93AF53ceFAdD2F45496E4067F6b3EE545B09`
 - **Miner:** [scripts/mine-pbitcoin.js](scripts/mine-pbitcoin.js) · **Live status script:** [scripts/pbitcoin-status.js](scripts/pbitcoin-status.js)
 - **Run a node:** [NODE_JOINING.md](NODE_JOINING.md)
 - **Official site:** https://34.148.123.122.nip.io/site/ — faucet, mining page, and the rules
