@@ -1,1 +1,92 @@
-Ly8gTG9jYWwgdGVzdCBmb3IgU2VhbGVyUmV3YXJkUEJUQyDigJQgcnVuIGFnYWluc3QgYSBsb2NhbCBIYXJkaGF0IG5vZGUgb25seS4KLy8gICAxLiBucHggaGFyZGhhdCBub2RlIC0tcG9ydCA4NTQ2IC0tY2hhaW4taWQgNDIwNjkgICAoc2VwYXJhdGUgdGVybWluYWwpCi8vICAgMi4gTUlORVJfUFJJVkFURV9LRVk9PHRocm93YXdheSB0ZXN0IGtleT4gbm9kZSBzY3JpcHRzL3Rlc3Qtc2VhbGVyLXJld2FyZC1wYnRjLWxvY2FsLmpzCi8vIFVzZXMgb25seSB0aGUgbG9jYWwgbm9kZSdzIHRocm93YXdheSB0ZXN0IGFjY291bnQuIE5ldmVyIHJ1biBhZ2FpbnN0IGxpdmUKLy8gY2hhaW4gLyBtYWlubmV0IHdpdGggdGhpcyBzY3JpcHQuIFRoZSBtb2NrIHRva2VuIHN0YW5kcyBpbiBmb3IgcEJUQwovLyAocmVhbCBwQlRDIGhhcyB0b3RhbFN1cHBseSAwIHVudGlsIHRoZSBmaXJzdCBtaW50cyBhZnRlciBibG9jayAxNTAwMCwKLy8gc28gaXQgY2Fubm90IGZ1bmQgYSBwb29sIHlldCDigJQgdGhlIG1vY2sgbGV0cyB0aGUgY2xhaW0gbG9naWMgYmUgdGVzdGVkKS4KLy8gVXNlcyB0aGUgU2VuZGVyIGNsYXNzIChzY3JpcHRzL3R4LmpzKSBiZWNhdXNlIHRoZSBsb2NhbCBub2RlIGNhbiBzZXJ2ZSBhCi8vIHJlY2VpcHQgYmVmb3JlIGl0cyBub25jZSBzdGF0ZSBjYXRjaGVzIHVwIOKAlCBiYWNrLXRvLWJhY2sgdHhzIG5lZWQgbG9jYWwKLy8gbm9uY2UgdHJhY2tpbmcuCmltcG9ydCB7IHJlYWRGaWxlIH0gZnJvbSAibm9kZTpmcy9wcm9taXNlcyI7CmltcG9ydCB7IGV0aGVycyB9IGZyb20gImV0aGVycyI7CmltcG9ydCB7IFNlbmRlciB9IGZyb20gIi4vdHguanMiOwoKY29uc3QgUlBDX1VSTCA9IHByb2Nlc3MuZW52LlBET0dFX1JQQ19VUkwgfHwgImh0dHA6Ly8xMjcuMC4wLjE6ODU0NiI7CmNvbnN0IEtFWSA9IHByb2Nlc3MuZW52Lk1JTkVSX1BSSVZBVEVfS0VZIHx8ICIiOwppZiAoIUtFWSkgdGhyb3cgbmV3IEVycm9yKCJTZXQgTUlORVJfUFJJVkFURV9LRVkgdG8gYSBsb2NhbCB0ZXN0LW5vZGUgdGhyb3dhd2F5IGtleSIpOwoKY29uc3QgVCA9IChuKSA9PiBldGhlcnMucGFyc2VVbml0cyhuLnRvU3RyaW5nKCksIDgpOyAvLyB0b2tlbnMgLT4gYmFzZSB1bml0cwpsZXQgZmFpbHVyZXMgPSAwOwpmdW5jdGlvbiBjaGVjayhsYWJlbCwgY29uZCwgZGV0YWlsID0gIiIpIHsKICBjb25zb2xlLmxvZyhgJHtjb25kID8gIlBBU1MiIDogIkZBSUwifSAgJHtsYWJlbH0ke2RldGFpbCA/ICIg4oCUICIgKyBkZXRhaWwgOiAiIn1gKTsKICBpZiAoIWNvbmQpIGZhaWx1cmVzICs9IDE7Cn0KCmFzeW5jIGZ1bmN0aW9uIGFydGlmYWN0KG5hbWUpIHsKICByZXR1cm4gSlNPTi5wYXJzZShhd2FpdCByZWFkRmlsZShgLi9hcnRpZmFjdHMvY29udHJhY3RzLyR7bmFtZX0uc29sLyR7bmFtZX0uanNvbmAsICJ1dGY4IikpOwp9Cgphc3luYyBmdW5jdGlvbiBtYWluKCkgewogIGNvbnN0IHByb3ZpZGVyID0gbmV3IGV0aGVycy5Kc29uUnBjUHJvdmlkZXIoUlBDX1VSTCk7CiAgY29uc3Qgd2FsbGV0ID0gbmV3IGV0aGVycy5XYWxsZXQoS0VZLCBwcm92aWRlcik7CiAgY29uc3Qgc2VuZGVyID0gbmV3IFNlbmRlcihwcm92aWRlciwgd2FsbGV0KTsKICBhd2FpdCBzZW5kZXIuaW5pdCgpOwogIGNvbnN0IG5ldCA9IGF3YWl0IHByb3ZpZGVyLmdldE5ldHdvcmsoKTsKICBjaGVjaygiY2hhaW4gaXMgNDIwNjkiLCBuZXQuY2hhaW5JZCA9PT0gNDIwNjluLCBgZ290ICR7bmV0LmNoYWluSWR9YCk7CgogIC8vIC0tLSBEZXBsb3kgbW9jayB0b2tlbiwgbWludCAxMDAwIHRvIHRoZSB0ZXN0ZXIgLS0tCiAgY29uc3QgbW9jayA9IGF3YWl0IGFydGlmYWN0KCJNb2NrRVJDMjAiKTsKICBjb25zdCB0b2tlbiA9IGF3YWl0IHNlbmRlci5kZXBsb3kobW9jay5hYmksIG1vY2suYnl0ZWNvZGUpOwogIGNvbnN0IHRva2VuQWRkciA9IGF3YWl0IHRva2VuLmdldEFkZHJlc3MoKTsKICBjb25zb2xlLmxvZygiTW9ja0VSQzIwIGRlcGxveWVkIChMT0NBTCBURVNUIE9OTFkpOiIsIHRva2VuQWRkcik7CiAgYXdhaXQgc2VuZGVyLmNhbGwodG9rZW4sICJtaW50Iiwgd2FsbGV0LmFkZHJlc3MsIFQoMTAwMCkpOwogIGNoZWNrKCJ0ZXN0ZXIgaG9sZHMgMTAwMCBtb2NrIHRva2VucyIsIChhd2FpdCB0b2tlbi5iYWxhbmNlT2Yod2FsbGV0LmFkZHJlc3MpKSA9PT0gVCgxMDAwKSk7CgogIC8vIC0tLSBEZXBsb3kgU2VhbGVyUmV3YXJkUEJUQzogMC4wMDEgcGVyIGJsb2NrLCBmdW5kZWQgd2l0aCA1MDAgLS0tCiAgY29uc3Qgc3IgPSBhd2FpdCBhcnRpZmFjdCgiU2VhbGVyUmV3YXJkUEJUQyIpOwogIGNvbnN0IHJld2FyZCA9IGF3YWl0IHNlbmRlci5kZXBsb3koc3IuYWJpLCBzci5ieXRlY29kZSwgdG9rZW5BZGRyLCAxMDAwMDBuKTsgLy8gMTAwMDAwIGJhc2UgdW5pdHMgPSAwLjAwMQogIGNvbnN0IHJld2FyZEFkZHIgPSBhd2FpdCByZXdhcmQuZ2V0QWRkcmVzcygpOwogIGNvbnNvbGUubG9nKCJTZWFsZXJSZXdhcmRQQlRDIGRlcGxveWVkIChMT0NBTCBURVNUIE9OTFkpOiIsIHJld2FyZEFkZHIpOwogIGNoZWNrKCJwYnRjIGlzIHRoZSBtb2NrIHRva2VuIiwgKGF3YWl0IHJld2FyZC5wYnRjKCkpID09PSB0b2tlbkFkZHIpOwogIGNoZWNrKCJyZXdhcmRQZXJCbG9jayBpcyAwLjAwMSIsIChhd2FpdCByZXdhcmQucmV3YXJkUGVyQmxvY2soKSkgPT09IDEwMDAwMG4pOwogIGNoZWNrKCJvd25lciBpcyB0aGUgZGVwbG95ZXIiLCAoYXdhaXQgcmV3YXJkLm93bmVyKCkpID09PSB3YWxsZXQuYWRkcmVzcyk7CgogIC8vIEZ1bmQgdGhlIHBvb2wgd2l0aCA1MDAgdmlhIGRpcmVjdCB0cmFuc2Zlci4KICBhd2FpdCBzZW5kZXIuY2FsbCh0b2tlbiwgInRyYW5zZmVyIiwgcmV3YXJkQWRkciwgVCg1MDApKTsKICBjaGVjaygicG9vbCBob2xkcyA1MDAiLCAoYXdhaXQgcmV3YXJkLmJhbGFuY2UoKSkgPT09IFQoNTAwKSk7CgogIC8vIC0tLSBjbGFpbSgpIHBheXMgYmxvY2suY29pbmJhc2UgKHRoZSBibG9jaydzIHNlYWxlcikgLS0tCiAgLy8gT24gYSBsb2NhbCBIYXJkaGF0IG5vZGUgdGhlIGNvaW5iYXNlIGlzIGEgZml4ZWQgYWRkcmVzcyAobm90IHRoZSB0ZXN0ZXIpLAogIC8vIHNvIHdlIGNoZWNrIHRoZSBjb2luYmFzZSdzIGJhbGFuY2UsIG5vdCB0aGUgdGVzdGVyJ3MuIE9uIHRoZSBsaXZlIFBET0dFCiAgLy8gY2hhaW4gKENsaXF1ZSksIGJsb2NrLmNvaW5iYXNlIElTIHRoZSBzaWduZXIgd2hvIHNlYWxlZCB0aGUgYmxvY2suCiAgY29uc3QgcmVjZWlwdCA9IGF3YWl0IHNlbmRlci5jYWxsKHJld2FyZCwgImNsYWltIik7CiAgY29uc3QgYmxvY2sgPSBhd2FpdCBwcm92aWRlci5nZXRCbG9jayhyZWNlaXB0LmJsb2NrTnVtYmVyKTsKICBjb25zdCBzZWFsZXIgPSBibG9jay5taW5lcjsKICBjb25zb2xlLmxvZygiY2xhaW0gYmxvY2sgc2VhbGVyIChjb2luYmFzZSk6Iiwgc2VhbGVyKTsKICBjb25zdCBzZWFsZXJCYWwgPSBhd2FpdCB0b2tlbi5iYWxhbmNlT2Yoc2VhbGVyKTsKICBjaGVjaygiY2xhaW0gcGF5cyAwLjAwMSB0byB0aGUgc2VhbGVyIChjb2luYmFzZSkiLCBzZWFsZXJCYWwgPT09IDEwMDAwMG4sIGBnb3QgJHtldGhlcnMuZm9ybWF0VW5pdHMoc2VhbGVyQmFsLCA4KX1gKTsKICBjaGVjaygicG9vbCBkcm9wcyB0byA0OTkuOTk5IiwgKGF3YWl0IHJld2FyZC5iYWxhbmNlKCkpID09PSBUKDUwMCkgLSAxMDAwMDBuKTsKICBjaGVjaygibGFzdFBhaWRCbG9jayBpcyB0aGUgY2xhaW0gYmxvY2siLCAoYXdhaXQgcmV3YXJkLmxhc3RQYWlkQmxvY2soKSkgPT09IEJpZ0ludChyZWNlaXB0LmJsb2NrTnVtYmVyKSk7CgogIC8vIC0tLSBTZWNvbmQgY2xhaW0gaW4gYSBuZXcgYmxvY2sgcGF5cyB0aGUgKHNhbWUpIHNlYWxlciBhZ2FpbiAtLS0KICBjb25zdCByZWNlaXB0MiA9IGF3YWl0IHNlbmRlci5jYWxsKHJld2FyZCwgImNsYWltIik7CiAgY29uc3QgYmxvY2syID0gYXdhaXQgcHJvdmlkZXIuZ2V0QmxvY2socmVjZWlwdDIuYmxvY2tOdW1iZXIpOwogIGNvbnN0IHNlYWxlckJhbDIgPSBhd2FpdCB0b2tlbi5iYWxhbmNlT2YoYmxvY2syLm1pbmVyKTsKICBjaGVjaygic2Vjb25kIGNsYWltIGluIGEgbmV3IGJsb2NrIHBheXMgYWdhaW4iLCBzZWFsZXJCYWwyID09PSAyMDAwMDBuLCBgZ290ICR7ZXRoZXJzLmZvcm1hdFVuaXRzKHNlYWxlckJhbDIsIDgpfWApOwoKICAvLyAtLS0gc2V0UmF0ZSAob3duZXIgb25seSkgLS0tCiAgYXdhaXQgc2VuZGVyLmNhbGwocmV3YXJkLCAic2V0UmF0ZSIsIDIwMDAwMG4pOwogIGNoZWNrKCJvd25lciBjYW4gc2V0IHJhdGUgdG8gMC4wMDIiLCAoYXdhaXQgcmV3YXJkLnJld2FyZFBlckJsb2NrKCkpID09PSAyMDAwMDBuKTsKICBhd2FpdCBzZW5kZXIuY2FsbChyZXdhcmQsICJzZXRSYXRlIiwgMTAwMDAwbik7CiAgY2hlY2soInJhdGUgcmVzdG9yZWQgdG8gMC4wMDEiLCAoYXdhaXQgcmV3YXJkLnJld2FyZFBlckJsb2NrKCkpID09PSAxMDAwMDBuKTsKCiAgLy8gLS0tIHdpdGhkcmF3IChvd25lciBvbmx5KSByZWNvdmVycyBmdW5kcyAtLS0KICBhd2FpdCBzZW5kZXIuY2FsbChyZXdhcmQsICJ3aXRoZHJhdyIsIFQoMTAwKSk7CiAgY2hlY2soIm93bmVyIGNhbiB3aXRoZHJhdyAxMDAgYmFjayIsIChhd2FpdCByZXdhcmQuYmFsYW5jZSgpKSA9PT0gVCg1MDApIC0gMjAwMDAwbiAtIFQoMTAwKSk7CgogIGNvbnNvbGUubG9nKGZhaWx1cmVzID09PSAwID8gIkFMTCBDSEVDS1MgUEFTU0VEIiA6IGAke2ZhaWx1cmVzfSBDSEVDSyhTKSBGQUlMRURgKTsKICBwcm9jZXNzLmV4aXQoZmFpbHVyZXMgPT09IDAgPyAwIDogMSk7Cn0KCm1haW4oKS5jYXRjaCgoZSkgPT4geyBjb25zb2xlLmVycm9yKGUubWVzc2FnZSB8fCBlKTsgcHJvY2Vzcy5leGl0KDEpOyB9KTsK
+// Local test for SealerRewardPBTC — run against a local Hardhat node only.
+//   1. npx hardhat node --port 8546 --chain-id 42069   (separate terminal)
+//   2. MINER_PRIVATE_KEY=<throwaway test key> node scripts/test-sealer-reward-pbtc-local.js
+// Uses only the local node's throwaway test account. Never run against live
+// chain / mainnet with this script. The mock token stands in for pBTC
+// (real pBTC has totalSupply 0 until the first mints after block 15000,
+// so it cannot fund a pool yet — the mock lets the claim logic be tested).
+// Uses the Sender class (scripts/tx.js) because the local node can serve a
+// receipt before its nonce state catches up — back-to-back txs need local
+// nonce tracking.
+import { readFile } from "node:fs/promises";
+import { ethers } from "ethers";
+import { Sender } from "./tx.js";
+
+const RPC_URL = process.env.PDOGE_RPC_URL || "http://127.0.0.1:8546";
+const KEY = process.env.MINER_PRIVATE_KEY || "";
+if (!KEY) throw new Error("Set MINER_PRIVATE_KEY to a local test-node throwaway key");
+
+const T = (n) => ethers.parseUnits(n.toString(), 8); // tokens -> base units
+let failures = 0;
+function check(label, cond, detail = "") {
+  console.log(`${cond ? "PASS" : "FAIL"}  ${label}${detail ? " — " + detail : ""}`);
+  if (!cond) failures += 1;
+}
+
+async function artifact(name) {
+  return JSON.parse(await readFile(`./artifacts/contracts/${name}.sol/${name}.json`, "utf8"));
+}
+
+async function main() {
+  const provider = new ethers.JsonRpcProvider(RPC_URL);
+  const wallet = new ethers.Wallet(KEY, provider);
+  const sender = new Sender(provider, wallet);
+  await sender.init();
+  const net = await provider.getNetwork();
+  check("chain is 42069", net.chainId === 42069n, `got ${net.chainId}`);
+
+  // --- Deploy mock token, mint 1000 to the tester ---
+  const mock = await artifact("MockERC20");
+  const token = await sender.deploy(mock.abi, mock.bytecode);
+  const tokenAddr = await token.getAddress();
+  console.log("MockERC20 deployed (LOCAL TEST ONLY):", tokenAddr);
+  await sender.call(token, "mint", wallet.address, T(1000));
+  check("tester holds 1000 mock tokens", (await token.balanceOf(wallet.address)) === T(1000));
+
+  // --- Deploy SealerRewardPBTC: 0.001 per block, funded with 500 ---
+  const sr = await artifact("SealerRewardPBTC");
+  const reward = await sender.deploy(sr.abi, sr.bytecode, tokenAddr, 100000n); // 100000 base units = 0.001
+  const rewardAddr = await reward.getAddress();
+  console.log("SealerRewardPBTC deployed (LOCAL TEST ONLY):", rewardAddr);
+  check("pbtc is the mock token", (await reward.pbtc()) === tokenAddr);
+  check("rewardPerBlock is 0.001", (await reward.rewardPerBlock()) === 100000n);
+  check("owner is the deployer", (await reward.owner()) === wallet.address);
+
+  // Fund the pool with 500 via direct transfer.
+  await sender.call(token, "transfer", rewardAddr, T(500));
+  check("pool holds 500", (await reward.balance()) === T(500));
+
+  // --- claim() pays block.coinbase (the block's sealer) ---
+  // On a local Hardhat node the coinbase is a fixed address (not the tester),
+  // so we check the coinbase's balance, not the tester's. On the live PDOGE
+  // chain (Clique), block.coinbase IS the signer who sealed the block.
+  const receipt = await sender.call(reward, "claim");
+  const block = await provider.getBlock(receipt.blockNumber);
+  const sealer = block.miner;
+  console.log("claim block sealer (coinbase):", sealer);
+  const sealerBal = await token.balanceOf(sealer);
+  check("claim pays 0.001 to the sealer (coinbase)", sealerBal === 100000n, `got ${ethers.formatUnits(sealerBal, 8)}`);
+  check("pool drops to 499.999", (await reward.balance()) === T(500) - 100000n);
+  check("lastPaidBlock is the claim block", (await reward.lastPaidBlock()) === BigInt(receipt.blockNumber));
+
+  // --- Second claim in a new block pays the (same) sealer again ---
+  const receipt2 = await sender.call(reward, "claim");
+  const block2 = await provider.getBlock(receipt2.blockNumber);
+  const sealerBal2 = await token.balanceOf(block2.miner);
+  check("second claim in a new block pays again", sealerBal2 === 200000n, `got ${ethers.formatUnits(sealerBal2, 8)}`);
+
+  // --- setRate (owner only) ---
+  await sender.call(reward, "setRate", 200000n);
+  check("owner can set rate to 0.002", (await reward.rewardPerBlock()) === 200000n);
+  await sender.call(reward, "setRate", 100000n);
+  check("rate restored to 0.001", (await reward.rewardPerBlock()) === 100000n);
+
+  // --- withdraw (owner only) recovers funds ---
+  await sender.call(reward, "withdraw", T(100));
+  check("owner can withdraw 100 back", (await reward.balance()) === T(500) - 200000n - T(100));
+
+  console.log(failures === 0 ? "ALL CHECKS PASSED" : `${failures} CHECK(S) FAILED`);
+  process.exit(failures === 0 ? 0 : 1);
+}
+
+main().catch((e) => { console.error(e.message || e); process.exit(1); });
