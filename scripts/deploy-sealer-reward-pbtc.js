@@ -1,1 +1,73 @@
-Ly8gRGVwbG95IFNlYWxlclJld2FyZFBCVEMgKHBheXMgdGhlIGJsb2NrIHNlYWxlciBpbiBQc2V1ZG9CaXRjb2luKSB0byB0aGUgUERPR0UgY2hhaW4uCi8vICAgMS4gQ29tcGlsZTogIG5weCBoYXJkaGF0IGNvbXBpbGUKLy8gICAyLiBSdW4gb24gdGhlIEdDRSBWTSBvbmx5IChpdCBuZWVkcyB0aGUgbGl2ZSBvcGVyYXRvciBrZXkpLiBUaGUgVk0ncwovLyAgICAgIC9ldGMvcGRvZ2UvcGRvZ2UtcmVsYXllci5lbnYgaG9sZHMgdGhlIGN1cnJlbnQgb3BlcmF0b3Iga2V5OyB0aGUKLy8gICAgICBkZXBsb3kgcnVucyB3aXRoIE9QRVJBVE9SX1BSSVZBVEVfS0VZIGZyb20gdGhlIGVudmlyb25tZW50LgovLyAgIDMuIERlcGxveSAoTk8gZnVuZGluZyB5ZXQpOiAgbm9kZSBzY3JpcHRzL2RlcGxveS1zZWFsZXItcmV3YXJkLXBidGMuanMKLy8KLy8gRGVwbG95cyBTZWFsZXJSZXdhcmRQQlRDIHdpdGggUHNldWRvQml0Y29pbiAweDNkODVmOTgxMDZiNjcxMUE0YWRFMTRFRDg2NjU1YmQyNUMyQ2Q5NmUKLy8gYW5kIGEgMC4wMDEgcEJUQyBwZXItYmxvY2sgcmV3YXJkLiBUaGUgcG9vbCBpcyBOT1QgZnVuZGVkIGhlcmUg4oCUIHRoZXJlIGlzCi8vIG5vIHBCVEMgaW4gZXhpc3RlbmNlIHlldCAodG90YWxTdXBwbHkgaXMgMCB1bnRpbCB0aGUgZmlyc3QgbWludHMgYWZ0ZXIKLy8gYmxvY2sgMTUwMDApLiBGdW5kIGl0IGxhdGVyIHdpdGggZnVuZCgpIG9uY2UgcEJUQyBoYXMgYmVlbiBtaW5lZC4KLy8gUmVxdWlyZXMgLmVudiB3aXRoIE9QRVJBVE9SX1BSSVZBVEVfS0VZLiBORVZFUiBjb21taXQgLmVudi4KaW1wb3J0IGRvdGVudiBmcm9tICJkb3RlbnYiOwpkb3RlbnYuY29uZmlnKCk7CmltcG9ydCB7IHJlYWRGaWxlIH0gZnJvbSAibm9kZTpmcy9wcm9taXNlcyI7CmltcG9ydCB7IGV0aGVycyB9IGZyb20gImV0aGVycyI7CmltcG9ydCB7IFNlbmRlciB9IGZyb20gIi4vdHguanMiOwoKY29uc3QgUlBDX1VSTCA9IHByb2Nlc3MuZW52LlBET0dFX1JQQ19VUkwgfHwgImh0dHA6Ly8xMjcuMC4wLjE6ODU0NSI7CmNvbnN0IFBCVEMgPSAiMHgzZDg1Zjk4MTA2YjY3MTFBNGFkRTE0RUQ4NjY1NWJkMjVDMkNkOTZlIjsKY29uc3QgUkVXQVJEX1BFUl9CTE9DSyA9IDEwMDAwMG47IC8vIDAuMDAxIHBCVEMgKDggZGVjaW1hbHMpCgphc3luYyBmdW5jdGlvbiBhcnRpZmFjdChuYW1lKSB7CiAgY29uc3QgcmF3ID0gYXdhaXQgcmVhZEZpbGUoYC4vYXJ0aWZhY3RzL2NvbnRyYWN0cy8ke25hbWV9LnNvbC8ke25hbWV9Lmpzb25gLCAidXRmOCIpOwogIHJldHVybiBKU09OLnBhcnNlKHJhdyk7Cn0KCmFzeW5jIGZ1bmN0aW9uIG1haW4oKSB7CiAgLy8gU2FmZXR5OiBvbmx5IGxvY2FsaG9zdCBSUENzLiBUaGUgbGl2ZSBjaGFpbiBpcyByZWFjaGVkIHRocm91Z2ggdGhlIFZNJ3MKICAvLyBvd24gMTI3LjAuMC4xOjg1NDUg4oCUIG5ldmVyIHRocm91Z2ggdGhlIHB1YmxpYyBVUkwuCiAgaWYgKCEvXmh0dHBzPzpcL1wvKDEyN1wuMFwuMFwuMXxsb2NhbGhvc3QpKDpcZCspP1wvLy50ZXN0KFJQQ19VUkwpICYmICEvXmh0dHBzPzpcL1wvKDEyN1wuMFwuMFwuMXxsb2NhbGhvc3QpKDpcZCspPyQvLnRlc3QoUlBDX1VSTCkpIHsKICAgIHRocm93IG5ldyBFcnJvcihgUmVmdXNpbmcgbm9uLWxvY2FsaG9zdCBSUEMgVVJMOiAke1JQQ19VUkx9LiBUaGlzIHNjcmlwdCBvbmx5IGRlcGxveXMgdG8gYSBsb2NhbCB0ZXN0IG5vZGUgb3IgdGhlIFZNLWxvY2FsIFJQQy5gKTsKICB9CgogIGNvbnN0IGtleSA9IHByb2Nlc3MuZW52Lk9QRVJBVE9SX1BSSVZBVEVfS0VZIHx8ICIiOwogIGlmICgha2V5KSB0aHJvdyBuZXcgRXJyb3IoIlNldCBPUEVSQVRPUl9QUklWQVRFX0tFWSBpbiAuZW52IChuZXZlciBjb21taXQgaXQsIG5ldmVyIHBhc3RlIGl0IGluIGNoYXQpIik7CgogIGNvbnN0IHByb3ZpZGVyID0gbmV3IGV0aGVycy5Kc29uUnBjUHJvdmlkZXIoUlBDX1VSTCk7CiAgY29uc3Qgd2FsbGV0ID0gbmV3IGV0aGVycy5XYWxsZXQoa2V5LCBwcm92aWRlcik7CiAgY29uc3Qgc2VuZGVyID0gbmV3IFNlbmRlcihwcm92aWRlciwgd2FsbGV0KTsKICBhd2FpdCBzZW5kZXIuaW5pdCgpOwoKICBjb25zdCBuZXQgPSBhd2FpdCBwcm92aWRlci5nZXROZXR3b3JrKCk7CiAgaWYgKG5ldC5jaGFpbklkICE9PSA0MjA2OW4pIHRocm93IG5ldyBFcnJvcihgV3JvbmcgY2hhaW4hIEV4cGVjdGVkIDQyMDY5IChQRE9HRSksIGdvdCAke25ldC5jaGFpbklkfWApOwoKICBjb25zdCBiYWwgPSBhd2FpdCBwcm92aWRlci5nZXRCYWxhbmNlKHdhbGxldC5hZGRyZXNzKTsKICBjb25zb2xlLmxvZygiRGVwbG95aW5nIFNlYWxlclJld2FyZFBCVEMgd2l0aDoiLCB3YWxsZXQuYWRkcmVzcyk7CiAgY29uc29sZS5sb2coIlBET0dFIGJhbGFuY2U6IiwgZXRoZXJzLmZvcm1hdEV0aGVyKGJhbCkpOwogIGlmIChiYWwgPT09IDBuKSB0aHJvdyBuZXcgRXJyb3IoIk9wZXJhdG9yIGhhcyBubyBQRE9HRSDigJQgZnVuZCBpdCBmaXJzdCIpOwoKICBjb25zdCBwYnRjID0gbmV3IGV0aGVycy5Db250cmFjdCgKICAgIFBCVEMsCiAgICBbImZ1bmN0aW9uIGJhbGFuY2VPZihhZGRyZXNzKSB2aWV3IHJldHVybnMgKHVpbnQyNTYpIiwgImZ1bmN0aW9uIHRvdGFsU3VwcGx5KCkgdmlldyByZXR1cm5zICh1aW50MjU2KSJdLAogICAgd2FsbGV0CiAgKTsKICBjb25zdCB0b3RhbFN1cHBseSA9IGF3YWl0IHBidGMudG90YWxTdXBwbHkoKTsKICBjb25zdCBvcFBidGMgPSBhd2FpdCBwYnRjLmJhbGFuY2VPZih3YWxsZXQuYWRkcmVzcyk7CiAgY29uc29sZS5sb2coIlBzZXVkb0JpdGNvaW4gdG90YWxTdXBwbHk6IiwgZXRoZXJzLmZvcm1hdFVuaXRzKHRvdGFsU3VwcGx5LCA4KSwgInBCVEMiKTsKICBjb25zb2xlLmxvZygiT3BlcmF0b3IgcEJUQyBiYWxhbmNlOiIsIGV0aGVycy5mb3JtYXRVbml0cyhvcFBidGMsIDgpLCAicEJUQyIpOwogIGNvbnNvbGUubG9nKCJOT1RFOiBwb29sIGlzIE5PVCBmdW5kZWQg4oCUIG5vIHBCVEMgZXhpc3RzIHlldC4gRnVuZCBpdCB3aXRoIGZ1bmQoKSBvbmNlIHBCVEMgaGFzIGJlZW4gbWluZWQgKGFmdGVyIGJsb2NrIDE1MDAwKS4iKTsKCiAgY29uc3QgeyBhYmksIGJ5dGVjb2RlIH0gPSBhd2FpdCBhcnRpZmFjdCgiU2VhbGVyUmV3YXJkUEJUQyIpOwogIGNvbnN0IHJld2FyZCA9IGF3YWl0IHNlbmRlci5kZXBsb3koYWJpLCBieXRlY29kZSwgUEJUQywgUkVXQVJEX1BFUl9CTE9DSyk7CiAgY29uc3QgYWRkciA9IGF3YWl0IHJld2FyZC5nZXRBZGRyZXNzKCk7CiAgY29uc29sZS5sb2coIlNlYWxlclJld2FyZFBCVEMgZGVwbG95ZWQgdG86IiwgYWRkcik7CiAgY29uc29sZS5sb2coInBidGM6IiwgYXdhaXQgcmV3YXJkLnBidGMoKSk7CiAgY29uc29sZS5sb2coInJld2FyZFBlckJsb2NrOiIsIGV0aGVycy5mb3JtYXRVbml0cyhhd2FpdCByZXdhcmQucmV3YXJkUGVyQmxvY2soKSwgOCksICJwQlRDIik7CiAgY29uc29sZS5sb2coIm93bmVyOiIsIGF3YWl0IHJld2FyZC5vd25lcigpKTsKICBjb25zb2xlLmxvZygicG9vbCBiYWxhbmNlOiIsIGV0aGVycy5mb3JtYXRVbml0cyhhd2FpdCByZXdhcmQuYmFsYW5jZSgpLCA4KSwgInBCVEMgKDAg4oCUIGZ1bmQgYWZ0ZXIgdGhlIGZpcnN0IHBCVEMgbWludHMpIik7CiAgY29uc29sZS5sb2coIlNFQUxFUl9SRVdBUkRfUEJUQ19BRERSRVNTPSIgKyBhZGRyKTsKfQoKbWFpbigpLmNhdGNoKChlKSA9PiB7IGNvbnNvbGUuZXJyb3IoZS5tZXNzYWdlIHx8IGUpOyBwcm9jZXNzLmV4aXQoMSk7IH0pOwo=
+// Deploy SealerRewardPBTC (pays the block sealer in PseudoBitcoin) to the PDOGE chain.
+//   1. Compile:  npx hardhat compile
+//   2. Run on the GCE VM only (it needs the live operator key). The VM's
+//      /etc/pdoge/pdoge-relayer.env holds the current operator key; the
+//      deploy runs with OPERATOR_PRIVATE_KEY from the environment.
+//   3. Deploy (NO funding yet):  node scripts/deploy-sealer-reward-pbtc.js
+//
+// Deploys SealerRewardPBTC with PseudoBitcoin 0x3d85f98106b6711A4adE14ED86655bd25C2Cd96e
+// and a 0.001 pBTC per-block reward. The pool is NOT funded here — there is
+// no pBTC in existence yet (totalSupply is 0 until the first mints after
+// block 15000). Fund it later with fund() once pBTC has been mined.
+// Requires .env with OPERATOR_PRIVATE_KEY. NEVER commit .env.
+import dotenv from "dotenv";
+dotenv.config();
+import { readFile } from "node:fs/promises";
+import { ethers } from "ethers";
+import { Sender } from "./tx.js";
+
+const RPC_URL = process.env.PDOGE_RPC_URL || "http://127.0.0.1:8545";
+const PBTC = "0x3d85f98106b6711A4adE14ED86655bd25C2Cd96e";
+const REWARD_PER_BLOCK = 100000n; // 0.001 pBTC (8 decimals)
+
+async function artifact(name) {
+  const raw = await readFile(`./artifacts/contracts/${name}.sol/${name}.json`, "utf8");
+  return JSON.parse(raw);
+}
+
+async function main() {
+  // Safety: only localhost RPCs. The live chain is reached through the VM's
+  // own 127.0.0.1:8545 — never through the public URL.
+  if (!/^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?\//.test(RPC_URL) && !/^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(RPC_URL)) {
+    throw new Error(`Refusing non-localhost RPC URL: ${RPC_URL}. This script only deploys to a local test node or the VM-local RPC.`);
+  }
+
+  const key = process.env.OPERATOR_PRIVATE_KEY || "";
+  if (!key) throw new Error("Set OPERATOR_PRIVATE_KEY in .env (never commit it, never paste it in chat)");
+
+  const provider = new ethers.JsonRpcProvider(RPC_URL);
+  const wallet = new ethers.Wallet(key, provider);
+  const sender = new Sender(provider, wallet);
+  await sender.init();
+
+  const net = await provider.getNetwork();
+  if (net.chainId !== 42069n) throw new Error(`Wrong chain! Expected 42069 (PDOGE), got ${net.chainId}`);
+
+  const bal = await provider.getBalance(wallet.address);
+  console.log("Deploying SealerRewardPBTC with:", wallet.address);
+  console.log("PDOGE balance:", ethers.formatEther(bal));
+  if (bal === 0n) throw new Error("Operator has no PDOGE — fund it first");
+
+  const pbtc = new ethers.Contract(
+    PBTC,
+    ["function balanceOf(address) view returns (uint256)", "function totalSupply() view returns (uint256)"],
+    wallet
+  );
+  const totalSupply = await pbtc.totalSupply();
+  const opPbtc = await pbtc.balanceOf(wallet.address);
+  console.log("PseudoBitcoin totalSupply:", ethers.formatUnits(totalSupply, 8), "pBTC");
+  console.log("Operator pBTC balance:", ethers.formatUnits(opPbtc, 8), "pBTC");
+  console.log("NOTE: pool is NOT funded — no pBTC exists yet. Fund it with fund() once pBTC has been mined (after block 15000).");
+
+  const { abi, bytecode } = await artifact("SealerRewardPBTC");
+  const reward = await sender.deploy(abi, bytecode, PBTC, REWARD_PER_BLOCK);
+  const addr = await reward.getAddress();
+  console.log("SealerRewardPBTC deployed to:", addr);
+  console.log("pbtc:", await reward.pbtc());
+  console.log("rewardPerBlock:", ethers.formatUnits(await reward.rewardPerBlock(), 8), "pBTC");
+  console.log("owner:", await reward.owner());
+  console.log("pool balance:", ethers.formatUnits(await reward.balance(), 8), "pBTC (0 — fund after the first pBTC mints)");
+  console.log("SEALER_REWARD_PBTC_ADDRESS=" + addr);
+}
+
+main().catch((e) => { console.error(e.message || e); process.exit(1); });
