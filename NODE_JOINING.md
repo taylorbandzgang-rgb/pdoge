@@ -1,1 +1,99 @@
-IyBSdW4gYSBQRE9HRSBOb2RlCgpQRE9HRSBpcyBhIGxpdmUsIHB1YmxpYyBFVk0gY2hhaW4uIEFueW9uZSBjYW4gcnVuIGEgbm9kZSBhbmQgam9pbiBpdC4gRm91ciBzdGVwcywgYWJvdXQgdGVuIG1pbnV0ZXMg4oCUIHBsdXMgYSBHbyBidWlsZCBmb3IgdGhlIGZvcmtlZCBnZXRoLgoKPiAqKllvdSBtdXN0IHJ1biB0aGUgZm9ya2VkIGdldGguKiogVGhlIFBET0dFIGNoYWluIHJ1bnMgYSBmb3JrIG9mIGdldGggMS4xMy4xNSB3aXRoIGEgcHJlY29tcGlsZSBhdCBgMHgxMDBgIHRoYXQgbGV0cyB0aGUgUHNldWRvQml0Y29pbiAocEJUQykgY29udHJhY3QgY2hlY2sgdmFsaWRhdG9yIHN0YXR1cy4gU3RvY2sgZ2V0aCBoYXMgbm8gc3VjaCBwcmVjb21waWxlLCBzbyBhIHN0b2NrLWdldGggbm9kZSBjYW5ub3QgbWludCBwQlRDIGFuZCB3aWxsIGRpc2FncmVlIHdpdGggdGhlIGNoYWluIG9uY2UgYSBjb250cmFjdCBjYWxscyBgMHgxMDBgIChhZnRlciBibG9jayAxNTAwMCkuIEdldCB0aGUgZm9yayBmcm9tIFtwZG9nZS1nZXRoXShodHRwczovL2dpdGh1Yi5jb20vdGF5bG9yYmFuZHpnYW5nLXJnYi9wZG9nZS1nZXRoKS4KCiMjIFdoYXQgeW91IG5lZWQKCnwgfCB8CnwtLS18LS0tfAp8ICoqQ2hhaW4gSUQqKiB8IGA0MjA2OWAgfAp8ICoqR2V0aCoqIHwgKipUaGUgUERPR0UgZm9yayBvZiBnZXRoIDEuMTMuMTUqKiDigJQgW3Bkb2dlLWdldGhdKGh0dHBzOi8vZ2l0aHViLmNvbS90YXlsb3JiYW5kemdhbmctcmdiL3Bkb2dlLWdldGgpLiBTdG9jayBnZXRoIDEuMTMuMTUgd2lsbCBzeW5jIGJ1dCBjYW5ub3QgbWludCBwQlRDOyBnZXRoIDEuMTcrIGRyb3BwZWQgQ2xpcXVlIGFuZCB3aWxsIHJlZnVzZSB0aGlzIGNoYWluIHwKfCAqKkdlbmVzaXMqKiB8IGBnZW5lc2lzLmpzb25gIGluIHRoaXMgcmVwbywgb3IgaHR0cHM6Ly8zNC4xNDguMTIzLjEyMi5uaXAuaW8vc2l0ZS9nZW5lc2lzLmpzb24g4oCUIHNhbWUgZmlsZSwgbWQ1IGA1MGI2Yjk0ZWYxZjU3NmU2YTc0ZTljYzExNzBhMDliZGAgfAp8ICoqQm9vdG5vZGUqKiB8IGBlbm9kZTovL2JlOTdlMWNmMTI4YTc0ZjNkMmQwZjVjYmE1YWIyZGJkNDg5NDU2ZWFkNDM5YjlmNjdiMjYxNDdiY2Q4NmYyZTNiZGU2NTk3ZmVmMWQxMDNmNzNlM2JjNzdjYzg2YjgzY2ExNmM1MmIxOWM0ZjVmZmFhZGRlOWIwMGFiNWFiNTQ0QDM0LjE0OC4xMjMuMTIyOjMwMzAzYCB8CgojIyBTdGVwIDEg4oCUIEluc3RhbGwgdGhlIGZvcmtlZCBnZXRoCgpDbG9uZSB0aGUgZm9yayBhbmQgYnVpbGQgaXQuIFlvdSBuZWVkIEdvIDEuMjEuIEJ1aWxkIGl0IHN0YXRpY2FsbHkgc28gaXQgcnVucyBhbnl3aGVyZSAodGhlIFZNIHJ1bnMgVWJ1bnR1IDIyLjA0KToKCmBgYGJhc2gKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0aHViLmNvbS90YXlsb3JiYW5kemdhbmctcmdiL3Bkb2dlLWdldGguZ2l0CmNkIHBkb2dlLWdldGgvZ28tZXRoZXJldW0KQ0dPX0VOQUJMRUQ9MCBnbyBidWlsZCAtbyAvdXNyL2xvY2FsL2Jpbi9nZXRoMTEzIC4vY21kL2dldGgKZ2V0aDExMyB2ZXJzaW9uICAgIyBleHBlY3Q6IEdldGgsIFZlcnNpb246IDEuMTMuMTUtc3RhYmxlCmBgYAoKV2UgaW5zdGFsbCBpdCBhcyBgZ2V0aDExM2Agc28gaXQgZG9lc24ndCBjbGFzaCB3aXRoIGFueSBvdGhlciBnZXRoIG9uIHlvdXIgbWFjaGluZS4gRG8gbm90IHVzZSBzdG9jayBnZXRoLCBhbmQgZG8gbm90IHVzZSBhIG5ld2VyIGdldGguCgojIyBTdGVwIDIg4oCUIEdldCB0aGUgZ2VuZXNpcyBhbmQgaW5pdGlhbGlzZQoKYGBgYmFzaApjdXJsIC1MTyBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vdGF5bG9yYmFuZHpnYW5nLXJnYi9wZG9nZS9tYWluL2dlbmVzaXMuanNvbgoKZ2V0aDExMyAtLWRhdGFkaXIgLi9wZG9nZS1kYXRhIGluaXQgZ2VuZXNpcy5qc29uCmBgYAoKVGhpcyBsb2FkcyB0aGUgbGl2ZSBzdGF0ZTogUHNldWRvQml0Y29pbiAocEJUQykgYW5kIGV2ZXJ5IHdhbGxldCBiYWxhbmNlLCBhbGwgYXQgdGhlIHNhbWUgYWRkcmVzc2VzIGFzIHRoZSBsaXZlIGNoYWluLiAoVGhlIG9sZCBwQml0Y29pbiBjb250cmFjdCBpcyBzdGlsbCBpbiB0aGUgc3RhdGUgYnV0IGlzIGFiYW5kb25lZCDigJQgZG8gbm90IG1pbmUgaXQuIFRoZSBjaGFpbiBtaW5lcyBwQlRDIG5vdy4pCgojIyBTdGVwIDMg4oCUIFN0YXJ0IHRoZSBub2RlIGFuZCBjb25uZWN0IHRvIHRoZSBib290bm9kZQoKYGBgYmFzaApnZXRoMTEzIC0tZGF0YWRpciAuL3Bkb2dlLWRhdGEgXAogIC0tbmV0d29ya2lkIDQyMDY5IFwKICAtLXBvcnQgMzAzMDMgXAogIC0taHR0cCAtLWh0dHAuYWRkciAxMjcuMC4wLjEgLS1odHRwLnBvcnQgODU0NSBcCiAgLS1odHRwLmFwaSBldGgsbmV0LHdlYjMsY2xpcXVlLGFkbWluIFwKICAtLXN5bmNtb2RlIGZ1bGwKYGBgCgpUaGVuLCBpbiBhIHNlY29uZCB0ZXJtaW5hbCwgYXR0YWNoIGFuZCBhZGQgdGhlIGJvb3Rub2RlOgoKYGBgYmFzaApnZXRoMTEzIGF0dGFjaCAuL3Bkb2dlLWRhdGEvZ2V0aC5pcGMKCj4KYWRtaW4uYWRkUGVlcigiZW5vZGU6Ly9iZTk3ZTFjZjEyOGE3NGYzZDJkMGY1Y2JhNWFiMmRiZDQ4OTQ1NmVhZDQzOWI5ZjY3YjI2MTQ3YmNkODZmMmUzYmRlNjU5N2ZlZjFkMTAzZjczZTNiYzc3Y2M4NmI4M2NhMTZjNTJiMTljNGY1ZmZhYWRkZTliMDBhYjVhYjU0NEAzNC4xNDguMTIzLjEyMjozMDMwMyIpCgpgYGAKCkRpc2NvdmVyeSBpcyBvbiwgc28geW91ciBub2RlIG1heSBmaW5kIHBlZXJzIG9uIGl0cyBvd24g4oCUIGlmIGl0IGhhc24ndCBwZWVyZWQgdXAgd2l0aGluIGEgbWludXRlLCBgYWRtaW4uYWRkUGVlcmAgYWJvdmUgaXMgdGhlIHJlbGlhYmxlIHBhdGguIE1ha2Ugc3VyZSBUQ1AvVURQICoqMzAzMDMqKiBpcyByZWFjaGFibGUgZnJvbSB0aGUgaW50ZXJuZXQsIG9yIHlvdXIgbm9kZSBjYW4ndCBiZSBkaWFsbGVkIGJhY2suCgojIyBTdGVwIDQg4oCUIENoZWNrIHlvdSdyZSBzeW5jZWQKCmBgYGJhc2gKPiBldGguY2hhaW5JZCAgICAgICMgNDIwNjkKPiBldGguc3luY2luZyAgICAgICMgZmFsc2Ugd2hlbiBjYXVnaHQgdXAKPiBldGguYmxvY2tOdW1iZXIgICMgc2hvdWxkIG1hdGNoIHRoZSBsaXZlIGNoYWluCmBgYAoKVGhhdCdzIGl0IOKAlCB5b3UncmUgb24gdGhlIGxpdmUgY2hhaW4uIFRvIHVzZSBpdCBpbiBNZXRhTWFzazogUlBDIGBodHRwczovLzM0LjE0OC4xMjMuMTIyLm5pcC5pb2AsIGNoYWluIElEIGA0MjA2OWAsIHN5bWJvbCBgUERPR0VgLgoKIyMgV2FudCB0byBzZWFsIGJsb2Nrcz8KClRoZSBjaGFpbiBoYXMgYSBzaW5nbGUgc2lnbmVyIHRvZGF5ICh0aGUgb3BlcmF0b3IsIGAweEQ4NDNBNTI2RUMxRERjMDA5NTEwYzJjZDM0MDNmMDZiMjA5NEMzNTZgKS4gTmV3IHZhbGlkYXRvcnMgYXJlIHZvdGVkIGluIGJ5IHRoZSBleGlzdGluZyBzaWduZXJzIOKAlCBubyB0b2tlbgpzdGFrZSwganVzdCBhIHZvdGUuIFJ1biBhIHJlbGlhYmxlIHN5bmNlZCBub2RlIG9uIHRoZSBmb3JrZWQgZ2V0aCwgdGhlbiBvcGVuIGEgR2l0SHViIGlzc3VlIHdpdGggeW91ciBub2RlJ3MgZW5vZGUgYW5kIGFkZHJlc3MsIGFuZCBhbiBleGlzdGluZyBzaWduZXIgd2lsbCBwcm9wb3NlIHlvdSB3aXRoCmBjbGlxdWUucHJvcG9zZSgiMHhZb3VyQWRkcmVzcyIsIHRydWUpYC4KCi0gKipNaW5pbmcgaXMgdmFsaWRhdG9yLW9ubHkuKiogT25seSBhIGN1cnJlbnQgQ2xpcXVlIHZhbGlkYXRvciBjYW4gbWludCBQc2V1ZG9CaXRjb2luIChwQlRDKS4gVGhlIGNvbnRyYWN0IGNoZWNrcyB2YWxpZGF0b3Igc3RhdHVzIHRocm91Z2ggdGhlIGZvcmtlZCBnZXRoIHByZWNvbXBpbGUgYXQgYDB4MTAwYC4gSWYgeW91IGFyZSBub3QgYSB2YWxpZGF0b3IsIHlvdXIgbWludCByZXZlcnRzIGV2ZW4gd2l0aCBhIHZhbGlkIHByb29mLW9mLXdvcmsgZGlnZXN0LiBCZWNvbWluZyBhIHZhbGlkYXRvciBpcyB3aGF0IGxldHMgeW91IG1pbmUg4oCUIHNlZSBbTUlOSU5HLm1kXShNSU5JTkcubWQpLgotICoqSWYgYSB2YWxpZGF0b3IgZ29lcyBvZmZsaW5lLCB0aGUgY2hhaW4ga2VlcHMgZ29pbmcuKiogVGhlIG5leHQgc2lnbmVyIHNlYWxzIGFmdGVyIGEgc2hvcnQgZGVsYXkuIFRoZSBjaGFpbiBvbmx5IHN0b3BzIGlmIGV2ZXJ5IHNpZ25lciBpcyBvZmZsaW5lIGF0IG9uY2UuCi0gKipBIHZhbGlkYXRvciBjYW4gYmUgcmVtb3ZlZCBieSBhIHZvdGUgb2YgdGhlIGV4aXN0aW5nIHNpZ25lcnMuKioKLSAqKlNlYWxpbmcgcGF5cyBpbiBQc2V1ZG9CaXRjb2luLioqIFRoZSBTZWFsZXJSZXdhcmRQQlRDIGNvbnRyYWN0IHBheXMgKiowLjAwMSBwQlRDIHBlciBibG9jayoqIHRvIHRoZSBzZWFsZXIgKGBibG9jay5jb2luYmFzZWApLCBvbgp0b3Agb2YgdGhlIFBET0dFIGdhcyBmZWVzLiBUaGUgcG9vbCBpcyBmdW5kZWQgZnJvbSBtaW5lZCBwQlRDIG9uY2UgbWluaW5nIHN0YXJ0cy4gQW55b25lIGNhbiBjYWxsIGBjbGFpbSgpYCBvbiB0aGUgY29udHJhY3QsIGJ1dCB0aGUgcGF5bWVudCBhbHdheXMKZ29lcyB0byB0aGUgc2VhbGVyIG9mIHRoZSBjdXJyZW50IGJsb2NrLCBuZXZlciB0aGUgY2FsbGVyLiBEZXRhaWxzOgpbTUlOSU5HLm1kXShNSU5JTkcubWQjc2VhbGVyLXJld2FyZHMpLgoKIyMgR2FzOiB5b3UgbmVlZCBQRE9HRSwgbm90IFBFVEgKClBET0dFIGlzIHRoZSBjaGFpbidzIG5hdGl2ZSBnYXMgdG9rZW4uICoqUEVUSCBjYW5ub3QgcGF5IGZvciBnYXMqKiDigJQgaXQncyBhbiBFUkMyMCBvbiBFdGhlcmV1bSBtYWlubmV0LiBUbyBnZXQgc3RhcnRlciBQRE9HRSwgdXNlIHRoZSBmcmVlIGZhdWNldCBvbiB0aGUgc2l0ZSDigJQKaHR0cHM6Ly8zNC4xNDguMTIzLjEyMi5uaXAuaW8vc2l0ZS8gLCAiR2V0IGZyZWUgUERPR0UiIHNlY3Rpb246IDEgUERPR0UgcGVyIGFkZHJlc3MgcGVyIGRheSwgbm8gc2lnbi11cC4gT3Igb3BlbiBhIEdpdEh1YiBpc3N1ZSB3aXRoIHlvdXIgUERPR0UgYWRkcmVzcyBhbmQgdGhlCm9wZXJhdG9yIHdpbGwgZnVuZCBlbm91Z2ggZm9yIGdhcy4KCiMjIElmIGl0IGJyZWFrcwoKLSAqKiJHZXRoIG9ubHkgc3VwcG9ydHMgUG9TIG5ldHdvcmtzIioqIOKAlCB5b3UncmUgb24gZ2V0aCAxLjE3Ky4gVXNlIHRoZSBmb3JrZWQgZ2V0aCAxLjEzLjE1LgotICoqImNsaXF1ZSBkb2VzIG5vdCBzdXBwb3J0IHNoYW5naGFpIGZvcmsiKiog4oCUIHdyb25nIGdlbmVzaXMgb3IgZ2V0aCB0b28gbmV3LiBVc2UgdGhlIGdlbmVzaXMgYWJvdmUgYW5kIHRoZSBmb3JrZWQgZ2V0aCAxLjEzLjE1LiBUaGUgY2hhaW4gaXMgcHJlLVNoYW5naGFpIGJ5IGRlc2lnbi4KLSAqKiJHTElCQ18yLjM4IG5vdCBmb3VuZCIqKiDigJQgeW91IGJ1aWx0IHRoZSBmb3JrZWQgZ2V0aCBkeW5hbWljYWxseSBsaW5rZWQgb24gYSBuZXdlciBPUy4gUmVidWlsZCBpdCBzdGF0aWNhbGx5OiBgQ0dPX0VOQUJMRUQ9MCBnbyBidWlsZCAtbyAvdXNyL2xvY2FsL2Jpbi9nZXRoMTEzIC4vY21kL2dldGhgLiBUaGUgc3RhdGljIGJpbmFyeSBydW5zIG9uIFVidW50dSAyMi4wNC4KLSAqKk5vZGUgd29uJ3QgcGVlcioqIOKAlCBjaGVjayBUQ1AvVURQIDMwMzAzIGlzIG9wZW4sIHRoZW4gYGFkbWluLmFkZFBlZXJgIHdpdGggdGhlIGVub2RlIGFib3ZlLiBJZiB5b3VyIGVub2RlIHNob3dzIGBkaXNjcG9ydD0wYCwgeW91IHN0YXJ0ZWQgd2l0aApgLS1ub2Rpc2NvdmVyYDsgcmVzdGFydCB3aXRob3V0IGl0LgotICoqV3JvbmcgY2hhaW4gLyBlbXB0eSBzdGF0ZSoqIOKAlCB5b3UgaW5pdGlhbGlzZWQgd2l0aCB0aGUgd3JvbmcgZ2VuZXNpcy4gV2lwZSBpdCAoYHJtIC1yZiAuL3Bkb2dlLWRhdGFgKSBhbmQgcmUtaW5pdCB3aXRoIHRoZSBnZW5lc2lzIGZyb20gdGhpcyByZXBvLgo=
+# Run a PDOGE Node
+
+PDOGE is a live, public EVM chain. Anyone can run a node and join it. Four steps, about ten minutes — plus a Go build for the forked geth.
+
+> **You must run the forked geth.** The PDOGE chain runs a fork of geth 1.13.15 with a precompile at `0x100` that lets the PseudoBitcoin (pBTC) contract check validator status. Stock geth has no such precompile, so a stock-geth node cannot mint pBTC and will disagree with the chain once a contract calls `0x100` (after block 15000). Get the fork from [pdoge-geth](https://github.com/taylorbandzgang-rgb/pdoge-geth).
+
+## What you need
+
+| | |
+|---|---|
+| **Chain ID** | `42069` |
+| **Geth** | **The PDOGE fork of geth 1.13.15** — [pdoge-geth](https://github.com/taylorbandzgang-rgb/pdoge-geth). Stock geth 1.13.15 will sync but cannot mint pBTC; geth 1.17+ dropped Clique and will refuse this chain |
+| **Genesis** | `genesis.json` in this repo, or https://34.148.123.122.nip.io/site/genesis.json — same file, md5 `50b6b94ef1f576e6a74e9cc1170a09bd` |
+| **Bootnode** | `enode://be97e1cf128a74f3d2d0f5cba5ab2dbd489456ead439b9f67b26147bcd86f2e3bde6597fef1d103f73e3bc77cc86b83ca16c52b19c4f5ffaadde9b00ab5ab544@34.148.123.122:30303` |
+
+## Step 1 — Install the forked geth
+
+Clone the fork and build it. You need Go 1.21. Build it statically so it runs anywhere (the VM runs Ubuntu 22.04):
+
+```bash
+git clone https://github.com/taylorbandzgang-rgb/pdoge-geth.git
+cd pdoge-geth/go-ethereum
+CGO_ENABLED=0 go build -o /usr/local/bin/geth113 ./cmd/geth
+geth113 version   # expect: Geth, Version: 1.13.15-stable
+```
+
+We install it as `geth113` so it doesn't clash with any other geth on your machine. Do not use stock geth, and do not use a newer geth.
+
+## Step 2 — Get the genesis and initialise
+
+```bash
+curl -LO https://raw.githubusercontent.com/taylorbandzgang-rgb/pdoge/main/genesis.json
+
+geth113 --datadir ./pdoge-data init genesis.json
+```
+
+This loads the live state: PseudoBitcoin (pBTC) and every wallet balance, all at the same addresses as the live chain. (The old pBitcoin contract is still in the state but is abandoned — do not mine it. The chain mines pBTC now.)
+
+## Step 3 — Start the node and connect to the bootnode
+
+```bash
+geth113 --datadir ./pdoge-data \
+  --networkid 42069 \
+  --port 30303 \
+  --http --http.addr 127.0.0.1 --http.port 8545 \
+  --http.api eth,net,web3,clique,admin \
+  --syncmode full
+```
+
+Then, in a second terminal, attach and add the bootnode:
+
+```bash
+geth113 attach ./pdoge-data/geth.ipc
+
+>
+admin.addPeer("enode://be97e1cf128a74f3d2d0f5cba5ab2dbd489456ead439b9f67b26147bcd86f2e3bde6597fef1d103f73e3bc77cc86b83ca16c52b19c4f5ffaadde9b00ab5ab544@34.148.123.122:30303")
+
+```
+
+Discovery is on, so your node may find peers on its own — if it hasn't peered up within a minute, `admin.addPeer` above is the reliable path. Make sure TCP/UDP **30303** is reachable from the internet, or your node can't be dialled back.
+
+## Step 4 — Check you're synced
+
+```bash
+> eth.chainId      # 42069
+> eth.syncing      # false when caught up
+> eth.blockNumber  # should match the live chain
+```
+
+That's it — you're on the live chain. To use it in MetaMask: RPC `https://34.148.123.122.nip.io`, chain ID `42069`, symbol `PDOGE`.
+
+## Want to seal blocks?
+
+The chain has a single signer today (the operator, `0xD843A526EC1DDc009510c2cd3403f06b2094C356`). New validators are voted in by the existing signers — no token
+stake, just a vote. Run a reliable synced node on the forked geth, then open a GitHub issue with your node's enode and address, and an existing signer will propose you with
+`clique.propose("0xYourAddress", true)`.
+
+- **Mining is validator-only.** Only a current Clique validator can mint PseudoBitcoin (pBTC). The contract checks validator status through the forked geth precompile at `0x100`. If you are not a validator, your mint reverts even with a valid proof-of-work digest. Becoming a validator is what lets you mine — see [MINING.md](MINING.md).
+- **If a validator goes offline, the chain keeps going.** The next signer seals after a short delay. The chain only stops if every signer is offline at once.
+- **A validator can be removed by a vote of the existing signers.**
+- **Sealing pays in PseudoBitcoin.** The SealerRewardPBTC contract pays **0.001 pBTC per block** to the sealer (`block.coinbase`), on
+top of the PDOGE gas fees. The pool is funded from mined pBTC once mining starts. Anyone can call `claim()` on the contract, but the payment always
+goes to the sealer of the current block, never the caller. Details:
+[MINING.md](MINING.md#sealer-rewards).
+
+## Gas: you need PDOGE, not PETH
+
+PDOGE is the chain's native gas token. **PETH cannot pay for gas** — it's an ERC20 on Ethereum mainnet. To get starter PDOGE, use the free faucet on the site —
+https://34.148.123.122.nip.io/site/ , "Get free PDOGE" section: 1 PDOGE per address per day, no sign-up. Or open a GitHub issue with your PDOGE address and the
+operator will fund enough for gas.
+
+## If it breaks
+
+- **"Geth only supports PoS networks"** — you're on geth 1.17+. Use the forked geth 1.13.15.
+- **"clique does not support shanghai fork"** — wrong genesis or geth too new. Use the genesis above and the forked geth 1.13.15. The chain is pre-Shanghai by design.
+- **"GLIBC_2.38 not found"** — you built the forked geth dynamically linked on a newer OS. Rebuild it statically: `CGO_ENABLED=0 go build -o /usr/local/bin/geth113 ./cmd/geth`. The static binary runs on Ubuntu 22.04.
+- **Node won't peer** — check TCP/UDP 30303 is open, then `admin.addPeer` with the enode above. If your enode shows `discport=0`, you started with
+`--nodiscover`; restart without it.
+- **Wrong chain / empty state** — you initialised with the wrong genesis. Wipe it (`rm -rf ./pdoge-data`) and re-init with the genesis from this repo.
