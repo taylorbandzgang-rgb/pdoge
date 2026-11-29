@@ -53,7 +53,7 @@ vault stays safe on Ethereum, but do not lock new PETH expecting wPETH right now
 Sealing blocks also pays in PseudoBitcoin, on top of the PDOGE gas fees the sealer already collects. The SealerRewardPBTC contract holds a
 pool of already-mined pBTC and pays **0.001 pBTC per block** to the sealer (`block.coinbase`).
 
-- **Contract:** source: [contracts/SealerRewardPBTC.sol](contracts/SealerRewardPBTC.sol) — deployed address to be added once deployed.
+- **Contract:** `0x55F54133825A33f2f222e1821648735D05669239` — source: [contracts/SealerRewardPBTC.sol](contracts/SealerRewardPBTC.sol)
 - **Rate:** 0.001 pBTC per block (100,000 base units at 8 decimals). The owner can change the rate; the pool is topped up from mined pBTC.
 - **Pool:** funded from mined pBTC once mining starts (there is no pBTC to fund it with until the first mints at block 15000).
 - **How to claim:** anyone can call `claim()` on the contract, but the payment always goes to the sealer of the current block, never the caller. A block with no
