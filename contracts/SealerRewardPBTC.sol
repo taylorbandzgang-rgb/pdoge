@@ -1,1 +1,81 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IE1JVApwcmFnbWEgc29saWRpdHkgXjAuOC4yNDsKCi8vLyBAdGl0bGUgU2VhbGVyUmV3YXJkUEJUQyDigJQgcGF5cyB0aGUgYmxvY2sgc2VhbGVyIGluIFBzZXVkb0JpdGNvaW4gKHBCVEMpLgovLy8gQG5vdGljZSBUaGUgUERPR0UgY2hhaW4gaXMgQ2xpcXVlIFBvQTogYmxvY2tzIGFyZSBzZWFsZWQgYnkgYSByb3RhdGluZwovLy8gc2V0IG9mIHNpZ25lcnMsIGFuZCB0aGUgc2VhbGVyIGFscmVhZHkgY29sbGVjdHMgdGhlIGJsb2NrJ3MgUERPR0UgZ2FzCi8vLyBmZWVzLiBUaGlzIGNvbnRyYWN0IGFkZHMgYSBQc2V1ZG9CaXRjb2luIHJld2FyZCBvbiB0b3AsIHNvIHZhbGlkYXRpbmcKLy8vIGVhcm5zIHRoZSBtaW5lZCBjb2luLiBUaGUgcmV3YXJkIGNvbWVzIGZyb20gYSBwb29sIG9mIGFscmVhZHktbWluZWQKLy8vIHBCVEMgKGZ1bmRlZCBieSB0aGUgb3BlcmF0b3Igb25jZSBtaW5pbmcgc3RhcnRzKTsgaXQgZG9lcyBub3QgbWludCBuZXcKLy8vIHBCVEMgYW5kIGRvZXMgbm90IGNoYW5nZSBob3cgcEJUQyBpcyBtaW5lZC4gVGhpcyBpcyB0aGUgcEJUQyB2ZXJzaW9uIG9mCi8vLyBTZWFsZXJSZXdhcmQgKHdoaWNoIHBheXMgcEJpdGNvaW4pOyBwQml0Y29pbiBpcyBhYmFuZG9uZWQuCi8vLyBAZGV2IEEgY2xhaW0gcGF5cyB0aGUgc2VhbGVyIG9mIHRoZSBDVVJSRU5UIGJsb2NrIG9ubHkgKGJsb2NrLmNvaW5iYXNlKS4KLy8vIFRoZSBjb250cmFjdCBjYW5ub3Qgc2VlIHBhc3QgYmxvY2tzJyBzZWFsZXJzLCBzbyBhIGJsb2NrIHdpdGggbm8gY2xhaW0KLy8vIGlzIHNraXBwZWQg4oCUIGl0IGlzIG5vdCBwYWlkIHJldHJvYWN0aXZlbHkuIE9uZSBwYXltZW50IHBlciBibG9jay4KaW50ZXJmYWNlIElFUkMyMCB7CiAgICBmdW5jdGlvbiB0cmFuc2ZlcihhZGRyZXNzIHRvLCB1aW50MjU2IGFtb3VudCkgZXh0ZXJuYWwgcmV0dXJucyAoYm9vbCk7CiAgICBmdW5jdGlvbiB0cmFuc2ZlckZyb20oYWRkcmVzcyBmcm9tLCBhZGRyZXNzIHRvLCB1aW50MjU2IGFtb3VudCkgZXh0ZXJuYWwgcmV0dXJucyAoYm9vbCk7CiAgICBmdW5jdGlvbiBiYWxhbmNlT2YoYWRkcmVzcyBhY2NvdW50KSBleHRlcm5hbCB2aWV3IHJldHVybnMgKHVpbnQyNTYpOwp9Cgpjb250cmFjdCBTZWFsZXJSZXdhcmRQQlRDIHsKICAgIGFkZHJlc3MgcHVibGljIGltbXV0YWJsZSBwYnRjOwogICAgYWRkcmVzcyBwdWJsaWMgb3duZXI7CiAgICB1aW50MjU2IHB1YmxpYyByZXdhcmRQZXJCbG9jazsKICAgIHVpbnQyNTYgcHVibGljIGxhc3RQYWlkQmxvY2s7CgogICAgZXZlbnQgQ2xhaW1lZChhZGRyZXNzIGluZGV4ZWQgc2VhbGVyLCB1aW50MjU2IGluZGV4ZWQgYmxvY2tOdW1iZXIsIHVpbnQyNTYgYW1vdW50KTsKICAgIGV2ZW50IEZ1bmRlZChhZGRyZXNzIGluZGV4ZWQgZnJvbSwgdWludDI1NiBhbW91bnQpOwogICAgZXZlbnQgUmF0ZUNoYW5nZWQodWludDI1NiBuZXdSYXRlKTsKICAgIGV2ZW50IE93bmVyc2hpcFRyYW5zZmVycmVkKGFkZHJlc3MgaW5kZXhlZCBuZXdPd25lcik7CgogICAgY29uc3RydWN0b3IoYWRkcmVzcyBfcGJ0YywgdWludDI1NiBfcmV3YXJkUGVyQmxvY2spIHsKICAgICAgICByZXF1aXJlKF9wYnRjICE9IGFkZHJlc3MoMCksICJwYnRjIGlzIHplcm8iKTsKICAgICAgICBwYnRjID0gX3BidGM7CiAgICAgICAgb3duZXIgPSBtc2cuc2VuZGVyOwogICAgICAgIHJld2FyZFBlckJsb2NrID0gX3Jld2FyZFBlckJsb2NrOwogICAgfQoKICAgIC8vLyBAbm90aWNlIFBheSB0aGUgc2VhbGVyIG9mIHRoZSBjdXJyZW50IGJsb2NrLiBBbnlvbmUgbWF5IGNhbGwgaXQ7CiAgICAvLy8gdGhlIHBheW1lbnQgYWx3YXlzIGdvZXMgdG8gYmxvY2suY29pbmJhc2UgKHRoZSBzZWFsZXIpLCBuZXZlciB0aGUgY2FsbGVyLgogICAgLy8vIFBheXMgb25jZSBwZXIgYmxvY2s7IGJsb2NrcyB3aXRoIG5vIGNsYWltIGFyZSBza2lwcGVkLgogICAgZnVuY3Rpb24gY2xhaW0oKSBleHRlcm5hbCB7CiAgICAgICAgcmVxdWlyZShibG9jay5udW1iZXIgPiBsYXN0UGFpZEJsb2NrLCAiYWxyZWFkeSBwYWlkIHRoaXMgYmxvY2siKTsKICAgICAgICByZXF1aXJlKElFUkMyMChwYnRjKS5iYWxhbmNlT2YoYWRkcmVzcyh0aGlzKSkgPj0gcmV3YXJkUGVyQmxvY2ssICJwb29sIGVtcHR5Iik7CiAgICAgICAgbGFzdFBhaWRCbG9jayA9IGJsb2NrLm51bWJlcjsKICAgICAgICBhZGRyZXNzIHNlYWxlciA9IGJsb2NrLmNvaW5iYXNlOwogICAgICAgIHJlcXVpcmUoSUVSQzIwKHBidGMpLnRyYW5zZmVyKHNlYWxlciwgcmV3YXJkUGVyQmxvY2spLCAidHJhbnNmZXIgZmFpbGVkIik7CiAgICAgICAgZW1pdCBDbGFpbWVkKHNlYWxlciwgYmxvY2subnVtYmVyLCByZXdhcmRQZXJCbG9jayk7CiAgICB9CgogICAgLy8vIEBub3RpY2UgVG9wIHVwIHRoZSBwb29sLiBDYWxsZXIgbXVzdCBhcHByb3ZlIHRoaXMgY29udHJhY3QgZmlyc3QuCiAgICBmdW5jdGlvbiBmdW5kKHVpbnQyNTYgYW1vdW50KSBleHRlcm5hbCB7CiAgICAgICAgcmVxdWlyZShJRVJDMjAocGJ0YykudHJhbnNmZXJGcm9tKG1zZy5zZW5kZXIsIGFkZHJlc3ModGhpcyksIGFtb3VudCksICJ0cmFuc2ZlciBmYWlsZWQiKTsKICAgICAgICBlbWl0IEZ1bmRlZChtc2cuc2VuZGVyLCBhbW91bnQpOwogICAgfQoKICAgIC8vLyBAbm90aWNlIENoYW5nZSB0aGUgcGVyLWJsb2NrIHJld2FyZC4gT3duZXIgb25seS4KICAgIGZ1bmN0aW9uIHNldFJhdGUodWludDI1NiBfcmV3YXJkUGVyQmxvY2spIGV4dGVybmFsIHsKICAgICAgICByZXF1aXJlKG1zZy5zZW5kZXIgPT0gb3duZXIsICJub3Qgb3duZXIiKTsKICAgICAgICByZXdhcmRQZXJCbG9jayA9IF9yZXdhcmRQZXJCbG9jazsKICAgICAgICBlbWl0IFJhdGVDaGFuZ2VkKF9yZXdhcmRQZXJCbG9jayk7CiAgICB9CgogICAgLy8vIEBub3RpY2UgUmVjb3ZlciBQc2V1ZG9CaXRjb2luIGZyb20gdGhlIHBvb2wuIE93bmVyIG9ubHkuCiAgICBmdW5jdGlvbiB3aXRoZHJhdyh1aW50MjU2IGFtb3VudCkgZXh0ZXJuYWwgewogICAgICAgIHJlcXVpcmUobXNnLnNlbmRlciA9PSBvd25lciwgIm5vdCBvd25lciIpOwogICAgICAgIHJlcXVpcmUoSUVSQzIwKHBidGMpLnRyYW5zZmVyKG93bmVyLCBhbW91bnQpLCAidHJhbnNmZXIgZmFpbGVkIik7CiAgICB9CgogICAgLy8vIEBub3RpY2UgSGFuZCBvd25lcnNoaXAgdG8gYSBuZXcgYWRkcmVzcy4gT3duZXIgb25seS4KICAgIGZ1bmN0aW9uIHRyYW5zZmVyT3duZXJzaGlwKGFkZHJlc3MgbmV3T3duZXIpIGV4dGVybmFsIHsKICAgICAgICByZXF1aXJlKG1zZy5zZW5kZXIgPT0gb3duZXIsICJub3Qgb3duZXIiKTsKICAgICAgICByZXF1aXJlKG5ld093bmVyICE9IGFkZHJlc3MoMCksICJuZXcgb3duZXIgaXMgemVybyIpOwogICAgICAgIG93bmVyID0gbmV3T3duZXI7CiAgICAgICAgZW1pdCBPd25lcnNoaXBUcmFuc2ZlcnJlZChuZXdPd25lcik7CiAgICB9CgogICAgZnVuY3Rpb24gYmFsYW5jZSgpIGV4dGVybmFsIHZpZXcgcmV0dXJucyAodWludDI1NikgewogICAgICAgIHJldHVybiBJRVJDMjAocGJ0YykuYmFsYW5jZU9mKGFkZHJlc3ModGhpcykpOwogICAgfQp9Cg==
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+/// @title SealerRewardPBTC — pays the block sealer in PseudoBitcoin (pBTC).
+/// @notice The PDOGE chain is Clique PoA: blocks are sealed by a rotating
+/// set of signers, and the sealer already collects the block's PDOGE gas
+/// fees. This contract adds a PseudoBitcoin reward on top, so validating
+/// earns the mined coin. The reward comes from a pool of already-mined
+/// pBTC (funded by the operator once mining starts); it does not mint new
+/// pBTC and does not change how pBTC is mined. This is the pBTC version of
+/// SealerReward (which pays pBitcoin); pBitcoin is abandoned.
+/// @dev A claim pays the sealer of the CURRENT block only (block.coinbase).
+/// The contract cannot see past blocks' sealers, so a block with no claim
+/// is skipped — it is not paid retroactively. One payment per block.
+interface IERC20 {
+    function transfer(address to, uint256 amount) external returns (bool);
+    function transferFrom(address from, address to, uint256 amount) external returns (bool);
+    function balanceOf(address account) external view returns (uint256);
+}
+
+contract SealerRewardPBTC {
+    address public immutable pbtc;
+    address public owner;
+    uint256 public rewardPerBlock;
+    uint256 public lastPaidBlock;
+
+    event Claimed(address indexed sealer, uint256 indexed blockNumber, uint256 amount);
+    event Funded(address indexed from, uint256 amount);
+    event RateChanged(uint256 newRate);
+    event OwnershipTransferred(address indexed newOwner);
+
+    constructor(address _pbtc, uint256 _rewardPerBlock) {
+        require(_pbtc != address(0), "pbtc is zero");
+        pbtc = _pbtc;
+        owner = msg.sender;
+        rewardPerBlock = _rewardPerBlock;
+    }
+
+    /// @notice Pay the sealer of the current block. Anyone may call it;
+    /// the payment always goes to block.coinbase (the sealer), never the caller.
+    /// Pays once per block; blocks with no claim are skipped.
+    function claim() external {
+        require(block.number > lastPaidBlock, "already paid this block");
+        require(IERC20(pbtc).balanceOf(address(this)) >= rewardPerBlock, "pool empty");
+        lastPaidBlock = block.number;
+        address sealer = block.coinbase;
+        require(IERC20(pbtc).transfer(sealer, rewardPerBlock), "transfer failed");
+        emit Claimed(sealer, block.number, rewardPerBlock);
+    }
+
+    /// @notice Top up the pool. Caller must approve this contract first.
+    function fund(uint256 amount) external {
+        require(IERC20(pbtc).transferFrom(msg.sender, address(this), amount), "transfer failed");
+        emit Funded(msg.sender, amount);
+    }
+
+    /// @notice Change the per-block reward. Owner only.
+    function setRate(uint256 _rewardPerBlock) external {
+        require(msg.sender == owner, "not owner");
+        rewardPerBlock = _rewardPerBlock;
+        emit RateChanged(_rewardPerBlock);
+    }
+
+    /// @notice Recover PseudoBitcoin from the pool. Owner only.
+    function withdraw(uint256 amount) external {
+        require(msg.sender == owner, "not owner");
+        require(IERC20(pbtc).transfer(owner, amount), "transfer failed");
+    }
+
+    /// @notice Hand ownership to a new address. Owner only.
+    function transferOwnership(address newOwner) external {
+        require(msg.sender == owner, "not owner");
+        require(newOwner != address(0), "new owner is zero");
+        owner = newOwner;
+        emit OwnershipTransferred(newOwner);
+    }
+
+    function balance() external view returns (uint256) {
+        return IERC20(pbtc).balanceOf(address(this));
+    }
+}
