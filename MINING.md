@@ -3,12 +3,12 @@
 PseudoBitcoin is a mineable token that lives **only** on the PDOGE chain (chain ID **42069**). Fair launch, zero premine, fixed 21M cap, Bitcoin-style halvings.
 Mining is proof-of-work inside the token contract — but only **validators** can mine. The contract checks validator status through the forked geth precompile at `0x100`.
 
-> **pBitcoin is replaced.** The old pBitcoin contract (`0x9575766161412b548300c231D883224F85d60DbD`) stays on-chain but is abandoned. Its supply is stranded. PseudoBitcoin (pBTC) is the validator-only successor, deployed Nov 28, 2026. Do not mine pBitcoin — mine pBTC.
+> **pBitcoin is replaced.** The old pBitcoin contract (`0x9575766161412b548300c231D883224F85d60DbD`) stays on-chain but is abandoned. Its supply is stranded. PseudoBitcoin (pBTC) is the validator-only successor. The first pBTC contract (deployed Nov 28, 2026) was bricked by a difficulty-adjustment overflow and replaced Nov 30, 2026 by the current contract below (same name, same symbol, fixed math). Do not mine pBitcoin — mine pBTC.
 
-> **Mining starts at block 15000.** The precompile that lets the contract check validator status goes live at block 15000 (Nov 29, 2026). Before that, `mint()` reverts for everyone. The contract is already deployed and waiting — mining starts automatically once block 15000 hits.
+> **Mining is live.** The precompile that lets the contract check validator status went live at block 15000 (Nov 29, 2026). The current contract was deployed Nov 30, 2026 and is mining now.
 
-> **Numbers below are live as of 2026-11-29.** They change with every mint. Refresh them anytime with
-`PSEUDOBITCOIN_ADDRESS=0x3d85f98106b6711A4adE14ED86655bd25C2Cd96e node scripts/pbitcoin-status.js` (read-only, no key needed) — it prints the same table from the
+> **Numbers below are live as of 2026-11-30.** They change with every mint. Refresh them anytime with
+`PSEUDOBITCOIN_ADDRESS=0x431d38134e1C3988A09AD3238681D9B926f8185E node scripts/pbitcoin-status.js` (read-only, no key needed) — it prints the same table from the
 chain itself. (The status script reads the pBTC contract; point it at the pBTC address, not the old pBitcoin address.)
 
 >
@@ -20,10 +20,10 @@ there. pBitcoin supply was 4,500 as of Nov 28 — that supply is now stranded in
 
 | | |
 |---|---|
-| **Contract** | `0x3d85f98106b6711A4adE14ED86655bd25C2Cd96e` |
+| **Contract** | `0x431d38134e1C3988A09AD3238681D9B926f8185E` |
 | **Name / symbol** | PseudoBitcoin / pBTC (an abbreviation, NOT the BTC ticker — this is *not* real Bitcoin) |
 | **Decimals** | 8 |
-| **Minted so far** | **0 / 21,000,000** (at deploy Nov 28, 2026 — mining starts at block 15000; run the status script for the live number) |
+| **Minted so far** | **350+ / 21,000,000** (deployed Nov 30, 2026 — mining live; run the status script for the live number) |
 | **Reward era** | **0 — 50 pBTC per mint** (halves at 10,500,000 minted, then 15,750,000, then 18,375,000…) |
 
 Successful mints, difficulty, and the next-mint estimate change constantly — run the status script above for the live numbers.
@@ -53,16 +53,16 @@ vault stays safe on Ethereum, but do not lock new PETH expecting wPETH right now
 Sealing blocks also pays in PseudoBitcoin, on top of the PDOGE gas fees the sealer already collects. The SealerRewardPBTC contract holds a
 pool of already-mined pBTC and pays **0.001 pBTC per block** to the sealer (`block.coinbase`).
 
-- **Contract:** `0x55F54133825A33f2f222e1821648735D05669239` — source: [contracts/SealerRewardPBTC.sol](contracts/SealerRewardPBTC.sol)
+- **Contract:** `0x7E8C32baB79BcC1cbaAa222262a232f2CC9049CB` — source: [contracts/SealerRewardPBTC.sol](contracts/SealerRewardPBTC.sol)
 - **Rate:** 0.001 pBTC per block (100,000 base units at 8 decimals). The owner can change the rate; the pool is topped up from mined pBTC.
-- **Pool:** funded from mined pBTC once mining starts (there is no pBTC to fund it with until the first mints at block 15000).
+- **Pool:** funded from mined pBTC and topped up automatically toward 500 pBTC (10% of mined pBTC, hourly).
 - **How to claim:** anyone can call `claim()` on the contract, but the payment always goes to the sealer of the current block, never the caller. A block with no
  claim is skipped — it is not paid retroactively. One payment per block.
 - **Why it exists:** it ties validating to mining. Validators are voted in by the existing signers (see [NODE_JOINING.md](NODE_JOINING.md)), and sealing itself earns the mined coin, so the people securing the chain are paid in the coin they mine.
 
 The pool is not a mint: it only pays out pBTC that was already mined. It cannot create new supply. The contract is **unaudited** and experimental.
 
-(The old pBitcoin SealerReward, `0xC74a93AF53ceFAdD2F45496E4067F6b3EE545B09`, pays pBitcoin from the abandoned contract. It is superseded by the pBTC version above.)
+(The old pBitcoin SealerReward, `0xC74a93AF53ceFAdD2F45496E4067F6b3EE545B09`, pays pBitcoin from the abandoned contract. It is superseded by the pBTC version above. The first pBTC SealerReward, `0x55F54133825A33f2f222e1821648735D05669239`, was tied to the bricked Nov 28 pBTC contract and is also superseded.)
 
 ## Mine it — one command (after setup)
 
@@ -79,7 +79,7 @@ npx hardhat compile
 
 # Mine one block, then stop. Loop without --once to keep mining.
 # You MUST be a validator (voted in) or the mint reverts.
-PSEUDOBITCOIN_ADDRESS=0x3d85f98106b6711A4adE14ED86655bd25C2Cd96e \
+PSEUDOBITCOIN_ADDRESS=0x431d38134e1C3988A09AD3238681D9B926f8185E \
 PDOGE_RPC_URL=http://127.0.0.1:8545 \
 MINER_PRIVATE_KEY=<your validator key, never share it> \
 node scripts/mine-pbitcoin.js --once
@@ -95,11 +95,11 @@ Don't take this page's word for it. Everything above is readable from the chain 
 
 ```bash
 # Same numbers, straight from the contract (read-only, public RPC):
-PSEUDOBITCOIN_ADDRESS=0x3d85f98106b6711A4adE14ED86655bd25C2Cd96e node scripts/pbitcoin-status.js
+PSEUDOBITCOIN_ADDRESS=0x431d38134e1C3988A09AD3238681D9B926f8185E node scripts/pbitcoin-status.js
 
 # Or raw RPC — totalSupply() at deploy is 0x0 (0 pBTC, no premine):
 curl -s -X POST https://34.148.123.122.nip.io -H 'Content-Type: application/json' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"eth_call","params":[{"to":"0x3d85f98106b6711A4adE14ED86655bd25C2Cd96e","data":"0x18160ddd"},"latest"]}'
+  -d '{"jsonrpc":"2.0","id":1,"method":"eth_call","params":[{"to":"0x431d38134e1C3988A09AD3238681D9B926f8185E","data":"0x18160ddd"},"latest"]}'
 
 # Check whether an address is a validator (precompile, live at/after block 15000):
 # isValidator(address) — call the pBTC contract's isValidator() with your address.
