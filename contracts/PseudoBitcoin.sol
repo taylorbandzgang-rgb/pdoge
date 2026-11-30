@@ -238,9 +238,19 @@ contract PseudoBitcoin {
         // newTarget = target * elapsed / 600, clamped to a 2x move per mint
         // so one fast (or slow) mint cannot swing difficulty wildly. Fast
         // mints (< 600s) shrink the target (harder); slow mints grow it.
+        // Elapsed is capped at 2x the target block time before the
+        // multiplication: any elapsed >= 1200s would clamp to target*2
+        // anyway, and the cap keeps miningTarget * elapsed from
+        // overflowing uint256 after a long gap between mints. (Without
+        // it, a gap over ~9 hours bricked the contract: the overflow
+        // reverted the whole mint, rolling back the lastMintTime update,
+        // so elapsed could only grow and no mint could ever succeed.)
         uint256 elapsed = block.timestamp - lastMintTime;
         lastMintTime = block.timestamp;
         if (elapsed > 0) {
+            if (elapsed > 2 * TARGET_BLOCK_TIME) {
+                elapsed = 2 * TARGET_BLOCK_TIME;
+            }
             uint256 newTarget = (miningTarget * elapsed) / TARGET_BLOCK_TIME;
             uint256 minTarget = miningTarget / 2;
             uint256 maxTarget = miningTarget * 2;
